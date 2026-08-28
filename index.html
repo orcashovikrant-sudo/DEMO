@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Orcasho — Live System Demo</title>
+<title>Orcasho, Live System Demo</title>
+<link rel="icon" type="image/png" href="/favicon.png?v=2"> 
 <style>
   @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap');
 
@@ -867,11 +868,11 @@
         <div style="font-family:var(--mono);font-size:9px;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;">Growth via patient referral</div>
       </div>
       <div class="ph-card" style="text-align:center;padding:12px 10px;">
-        <div style="font-family:var(--mono);font-size:26px;font-weight:700;color:var(--green);line-height:1;margin-bottom:4px;">80%</div>
-        <div style="font-family:var(--mono);font-size:9px;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;">Revenue from retained patients</div>
+        <div style="font-family:var(--mono);font-size:26px;font-weight:700;color:var(--green);line-height:1;margin-bottom:4px;">86%</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;">Orders from retained patients</div>
       </div>
       <div class="ph-card" style="text-align:center;padding:12px 10px;">
-        <div style="font-family:var(--mono);font-size:26px;font-weight:700;color:var(--sky);line-height:1;margin-bottom:4px;">10:1</div>
+        <div style="font-family:var(--mono);font-size:26px;font-weight:700;color:var(--sky);line-height:1;margin-bottom:4px;">7:1</div>
         <div style="font-family:var(--mono);font-size:9px;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;">LTV to CAC</div>
       </div>
       <div class="ph-card" style="text-align:center;padding:12px 10px;">
@@ -1211,16 +1212,16 @@ const compounds = [
 ];
 
 const logLines = [
-  { t:'00:00', px:'[INIT]',    cls:'log-prefix-blue',  msg:'Patient state vector loaded — ', val:'15 dimensions' },
-  { t:'00:01', px:'[SCAN]',    cls:'log-prefix-cyan',  msg:'Library scan started — ', val:'81 compounds' },
-  { t:'00:03', px:'[SCORE]',   cls:'log-prefix-amber', msg:'Top match: Mg-Bisglycinate — sim=', val:'0.91' },
-  { t:'00:04', px:'[SCORE]',   cls:'log-prefix-amber', msg:'Zinc Carnosine — sim=', val:'0.88' },
-  { t:'00:05', px:'[SCORE]',   cls:'log-prefix-amber', msg:'Ferrous Bisglycinate — sim=', val:'0.82' },
+  { t:'00:00', px:'[INIT]',    cls:'log-prefix-blue',  msg:'Patient state vector loaded, ', val:'15 dimensions' },
+  { t:'00:01', px:'[SCAN]',    cls:'log-prefix-cyan',  msg:'Library scan started, ', val:'81 compounds' },
+  { t:'00:03', px:'[SCORE]',   cls:'log-prefix-amber', msg:'Top match: Mg-Bisglycinate, sim=', val:'0.91' },
+  { t:'00:04', px:'[SCORE]',   cls:'log-prefix-amber', msg:'Zinc Carnosine, sim=', val:'0.88' },
+  { t:'00:05', px:'[SCORE]',   cls:'log-prefix-amber', msg:'Ferrous Bisglycinate, sim=', val:'0.82' },
   { t:'00:06', px:'[DELTA]',   cls:'log-prefix-cyan',  msg:'Cosine drift detected: prev=0.41, target=', val:'0.87' },
-  { t:'00:08', px:'[PROTOCOL]',cls:'log-prefix-green', msg:'6-compound stack generated — ', val:'dosing calibrated' },
-  { t:'00:09', px:'[OUTCOME]', cls:'log-prefix-green', msg:'PPI taper initiated — cycle 2 response: ', val:'positive' },
+  { t:'00:08', px:'[PROTOCOL]',cls:'log-prefix-green', msg:'6-compound stack generated, ', val:'dosing calibrated' },
+  { t:'00:09', px:'[OUTCOME]', cls:'log-prefix-green', msg:'PPI taper initiated, cycle 2 response: ', val:'positive' },
   { t:'00:10', px:'[SYSTEM]',  cls:'log-prefix-blue',  msg:'Next evaluation scheduled: ', val:'Day 20' },
-  { t:'00:11', px:'[OK]',      cls:'log-prefix-green', msg:'Cycle 2 protocol committed — ', val:'automation: 95%' },
+  { t:'00:11', px:'[OK]',      cls:'log-prefix-green', msg:'Cycle 2 protocol committed, ', val:'automation: 95%' },
 ];
 
 // ── INIT ──────────────────────────────────────────────────────
@@ -1286,7 +1287,7 @@ function setNode(id, active) {
   else el.classList.remove('active');
 }
 
-// Phase 1: Measure — update vector bars
+// Phase 1: Measure, update vector bars
 function phase1() {
   setNode('n-patient', true);
   setArrow('arr-1','arr-1-tip', true);
@@ -1318,7 +1319,7 @@ function phase1() {
   }, 1500);
 }
 
-// Phase 2: Compute — log lines appear + ring fills
+// Phase 2: Compute, log lines appear + ring fills
 function phase2() {
   setArrow('arr-2','arr-2-tip', true);
   setNode('n-compute', true);
@@ -1339,7 +1340,7 @@ function phase2() {
   });
 }
 
-// Phase 3: Prescribe — protocol items appear
+// Phase 3: Prescribe, protocol items appear
 function phase3() {
   setArrow('arr-3','arr-3-tip', true);
   setNode('n-prescribe', true);
